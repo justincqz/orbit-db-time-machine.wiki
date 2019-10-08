@@ -1,0 +1,1 @@
+This page is intended to set style guidelines for code in the orbitdb-time-machine repository.
